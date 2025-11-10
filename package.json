@@ -1,0 +1,39 @@
+{
+  "name": "passport-auth-nodejs",
+  "version": "1.0.0",
+  "description": "Passport Authentication Template for NodeJS",
+  "homepage": "https://github.com/erxon/passport-auth-nodejs#readme",
+  "bugs": {
+    "url": "https://github.com/erxon/passport-auth-nodejs/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/erxon/passport-auth-nodejs.git"
+  },
+  "license": "ISC",
+  "author": "Ericson Castasus",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon server.js"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "connect-mongo": "^5.1.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "express-session": "^1.18.2",
+    "helmet": "^8.1.0",
+    "local": "^0.3.3",
+    "mongoose": "^8.19.3",
+    "passport": "^0.7.0",
+    "passport-google-oauth20": "^2.0.0",
+    "passport-local": "^1.0.0",
+    "winston": "^3.18.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
